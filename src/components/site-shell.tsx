@@ -22,7 +22,7 @@ function Wordmark() {
 function ApplyButton({ mobile = false }: { mobile?: boolean }) {
   return (
     <Button asChild size={mobile ? "default" : "sm"} className="editorial-button">
-      <Link to="/puppies#application">
+      <Link to="/puppies" hash="application">
         Apply for a puppy <ArrowRight aria-hidden="true" />
       </Link>
     </Button>

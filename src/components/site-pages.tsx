@@ -28,7 +28,7 @@ function ApplyLink({ outline = false }: { outline?: boolean }) {
       variant={outline ? "outline" : "default"}
       className={outline ? "editorial-button editorial-button--outline" : "editorial-button"}
     >
-      <Link to="/puppies#application">
+      <Link to="/puppies" hash="application">
         Apply for a puppy <ArrowRight aria-hidden="true" />
       </Link>
     </Button>
