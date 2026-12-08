@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site structure
+- Keep each public page in its own TanStack route and share the site header and footer through one shell, so navigation and branding stay consistent across the prototype.
