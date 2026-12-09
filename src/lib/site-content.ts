@@ -5,7 +5,7 @@ import redCollarPuppy from "@/assets/red-collar-puppy.jpg.asset.json";
 import familyDogs from "@/assets/family-dogs-sunshine.jpg.asset.json";
 import puppyRoom from "@/assets/puppy-room.jpg.asset.json";
 
-export const SITE_NAME = "Zannatul Ferdousi";
+export const SITE_NAME = "Willow Creek Doodles";
 
 export const navigationItems = [
   { label: "Home", to: "/" },
