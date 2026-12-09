@@ -113,35 +113,36 @@ function SiteFooter() {
             ))}
           </nav>
         </div>
-        <div className="footer-column">
-          <h2>Stay in touch</h2>
-          <div className="footer-socials" aria-label="Social profiles to be added">
-            <Button
-              className="footer-social-button"
-              variant="outline"
-              size="icon"
-              disabled
-              aria-label="Instagram profile to be added"
-              title="Instagram profile to be added"
-            >
-              <Instagram aria-hidden="true" />
-            </Button>
-            <Button
-              className="footer-social-button"
-              variant="outline"
-              size="icon"
-              disabled
-              aria-label="Facebook profile to be added"
-              title="Facebook profile to be added"
-            >
-              <Facebook aria-hidden="true" />
-            </Button>
-          </div>
+        
+<div className="footer-socials" aria-label="Social media profiles">
+  <a
+    className="footer-social-button"
+    href="https://www.instagram.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Visit our Instagram profile"
+    title="Instagram"
+  >
+    <Instagram aria-hidden="true" size={20} />
+  </a>
+
+  <a
+    className="footer-social-button"
+    href="https://www.facebook.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Visit our Facebook profile"
+    title="Facebook"
+  >
+    <Facebook aria-hidden="true" size={20} />
+  </a>
+</div>
+
           <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
         </div>
       </div>
       <div className="site-container footer-bottom">
-        <span>© {new Date().getFullYear()} {SITE_NAME}</span>
+        <span>© {new Date().getFullYear()} {SITE_NAME}</span><span>All righsts reserved. Developed by Zannatul.</span>
         <span>Raised with care, matched with intention.</span>
       </div>
     </footer>
