@@ -113,38 +113,50 @@ function SiteFooter() {
             ))}
           </nav>
         </div>
-        
+
 <div className="footer-socials" aria-label="Social media profiles">
   <a
-    className="footer-social-button"
     href="https://www.instagram.com/"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Visit our Instagram profile"
+    className="footer-social-button"
+    aria-label="Instagram"
     title="Instagram"
+    style={{ display: "inline-flex", alignItems: "center", justifyContent: "center" }}
   >
-    <Instagram aria-hidden="true" size={20} />
+    <Instagram size={20} />
   </a>
 
   <a
-    className="footer-social-button"
     href="https://www.facebook.com/"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Visit our Facebook profile"
+    className="footer-social-button"
+    aria-label="Facebook"
     title="Facebook"
+    style={{ display: "inline-flex", alignItems: "center", justifyContent: "center" }}
   >
-    <Facebook aria-hidden="true" size={20} />
+    <Facebook size={20} />
   </a>
 </div>
 
           <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
         </div>
       </div>
-      <div className="site-container footer-bottom">
-        <span>© {new Date().getFullYear()} {SITE_NAME}</span><span>All righsts reserved. Developed by Zannatul.</span>
-        <span>Raised with care, matched with intention.</span>
-      </div>
+     <div
+  className="site-container footer-bottom"
+  style={{
+    display: "flex",
+    flexWrap: "wrap",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: "12px",
+  }}
+>
+  <span>© {new Date().getFullYear()} {SITE_NAME}</span>
+  <span>All rights reserved. Developed by Zannatul.</span>
+  <span>Raised with care, matched with intention.</span>
+</div>
     </footer>
   );
 }
