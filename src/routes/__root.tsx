@@ -82,13 +82,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Zannatul Ferdousi | Thoughtfully Raised Puppies" },
+      { title: "Willow Creek Doodles | Thoughtfully Raised Puppies" },
       {
         name: "description",
         content: "A warm, thoughtful puppy-breeding website focused on health, care, and finding the right home.",
       },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Zannatul Ferdousi | Thoughtfully Raised Puppies" },
+      { property: "og:title", content: "Willow Creek Doodles | Thoughtfully Raised Puppies" },
       {
         property: "og:description",
         content: "A warm, thoughtful puppy-breeding website focused on health, care, and finding the right home.",
