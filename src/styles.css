@@ -412,9 +412,22 @@
 .footer-social-button {
   width: 2.6rem;
   height: 2.6rem;
-  border: 1px solid color-mix(in oklab, var(--background) 28%, transparent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in oklab, var(--background) 45%, transparent);
+  border-radius: 50%;
   color: var(--background);
-  opacity: 0.64;
+  opacity: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+.footer-social-button:hover {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--deep);
 }
 
 .footer-social-note {
