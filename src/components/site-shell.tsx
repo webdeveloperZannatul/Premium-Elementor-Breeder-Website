@@ -114,6 +114,7 @@ function SiteFooter() {
           </nav>
         </div>
 
+    
 <div className="footer-socials" aria-label="Social media profiles">
   <a
     href="https://www.instagram.com/"
@@ -121,8 +122,6 @@ function SiteFooter() {
     rel="noopener noreferrer"
     className="footer-social-button"
     aria-label="Instagram"
-    title="Instagram"
-    style={{ display: "inline-flex", alignItems: "center", justifyContent: "center" }}
   >
     <Instagram size={20} />
   </a>
@@ -133,12 +132,11 @@ function SiteFooter() {
     rel="noopener noreferrer"
     className="footer-social-button"
     aria-label="Facebook"
-    title="Facebook"
-    style={{ display: "inline-flex", alignItems: "center", justifyContent: "center" }}
   >
     <Facebook size={20} />
   </a>
 </div>
+
 
           <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
         </div>
