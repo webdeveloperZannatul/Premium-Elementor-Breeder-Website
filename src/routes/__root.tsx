@@ -5,7 +5,7 @@ import {
   createRootRouteWithContext,
   useRouter,
   HeadContent,
-  Scripts,
+  Scripts, 
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { type ReactNode } from "react";
