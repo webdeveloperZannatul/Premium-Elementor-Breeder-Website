@@ -92,6 +92,7 @@ function SiteHeader() {
   );
 }
 
+
 function SiteFooter() {
   return (
     <footer className="site-footer">
@@ -103,6 +104,7 @@ function SiteFooter() {
             conversation.
           </p>
         </div>
+
         <div className="footer-column">
           <h2>Explore</h2>
           <nav className="footer-links" aria-label="Footer navigation">
@@ -114,109 +116,98 @@ function SiteFooter() {
           </nav>
         </div>
 
-    
-<div className="footer-column">
-  <h2>Stay in touch</h2>
+        <div className="footer-column">
+          <h2>Stay in touch</h2>
 
-  <div
-    aria-label="Social media profiles"
-    style={{
-      display: "flex",
-      alignItems: "center",
-      gap: "12px",
-      marginTop: "12px",
-    }}
-  >
-    <a
-      href="https://www.instagram.com/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Instagram"
-      title="Instagram"
-      style={{
-        width: "42px",
-        height: "42px",
-        display: "inline-flex",
-        alignItems: "center",
-        justifyContent: "center",
-        border: "1px solid rgba(255,255,255,0.4)",
-        borderRadius: "50%",
-        color: "#ffffff",
-        textDecoration: "none",
-        cursor: "pointer",
-      }}
-    >
-      <Instagram size={20} aria-hidden="true" />
-    </a>
+          <div
+            aria-label="Social media profiles"
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "12px",
+              marginTop: "12px",
+            }}
+          >
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              title="Instagram"
+              style={{
+                width: "42px",
+                height: "42px",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                border: "1px solid rgba(255,255,255,0.5)",
+                borderRadius: "50%",
+                color: "#ffffff",
+                backgroundColor: "rgba(255,255,255,0.08)",
+                textDecoration: "none",
+              }}
+            >
+              <Instagram size={20} aria-hidden="true" />
+            </a>
 
-    <a
-      href="https://www.facebook.com/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Facebook"
-      title="Facebook"
-      style={{
-        width: "42px",
-        height: "42px",
-        display: "inline-flex",
-        alignItems: "center",
-        justifyContent: "center",
-        border: "1px solid rgba(255,255,255,0.4)",
-        borderRadius: "50%",
-        color: "#ffffff",
-        textDecoration: "none",
-        cursor: "pointer",
-      }}
-    >
-      <Facebook size={20} aria-hidden="true" />
-    </a>
-  </div>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              title="Facebook"
+              style={{
+                width: "42px",
+                height: "42px",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                border: "1px solid rgba(255,255,255,0.5)",
+                borderRadius: "50%",
+                color: "#ffffff",
+                backgroundColor: "rgba(255,255,255,0.08)",
+                textDecoration: "none",
+              }}
+            >
+              <Facebook size={20} aria-hidden="true" />
+            </a>
+          </div>
 
-  <p
-    style={{
-      marginTop: "14px",
-      color: "#ffffff",
-      fontSize: "12px",
-      lineHeight: 1.6,
-    }}
-  >
-    Follow us for updates, puppy photos, and more.
-  </p>
-</div>
-
-          <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
+          <p
+            style={{
+              marginTop: "14px",
+              color: "#ffffff",
+              fontSize: "12px",
+              lineHeight: 1.6,
+            }}
+          >
+            Follow us for updates, puppy photos, and more.
+          </p>
         </div>
       </div>
-     
-<div
-  className="site-container footer-bottom"
-  style={{
-    display: "flex",
-    flexWrap: "wrap",
-    alignItems: "center",
-    justifyContent: "space-between",
-    gap: "12px",
-    padding: "18px 0",
-    borderTop: "1px solid rgba(255,255,255,0.25)",
-    color: "#ffffff",
-    fontSize: "12px",
-    width: "100%",
-    boxSizing: "border-box",
-  }}
->
-  <span style={{ display: "inline-block", color: "#ffffff" }}>
-    © {new Date().getFullYear()} {SITE_NAME}
-  </span>
 
-  <span style={{ display: "inline-block", color: "#ffffff" }}>
-    All rights reserved. Developed by Zannatul.
-  </span>
+      <div
+        className="site-container footer-bottom"
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: "12px",
+          padding: "18px 0",
+          borderTop: "1px solid rgba(255,255,255,0.25)",
+          color: "#ffffff",
+          fontSize: "12px",
+          width: "100%",
+          boxSizing: "border-box",
+        }}
+      >
+        <span>
+          © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.
+        </span>
 
-  <span style={{ display: "inline-block", color: "#ffffff" }}>
-    Raised with care, matched with intention.
-  </span>
-</div>
-
+        <span>Developed by Zannatul.</span>
+      </div>
     </footer>
   );
 }
