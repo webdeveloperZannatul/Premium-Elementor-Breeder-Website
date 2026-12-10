@@ -187,7 +187,8 @@ function SiteFooter() {
           <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
         </div>
       </div>
-     <div
+     
+<div
   className="site-container footer-bottom"
   style={{
     display: "flex",
@@ -195,12 +196,27 @@ function SiteFooter() {
     alignItems: "center",
     justifyContent: "space-between",
     gap: "12px",
+    padding: "18px 0",
+    borderTop: "1px solid rgba(255,255,255,0.25)",
+    color: "#ffffff",
+    fontSize: "12px",
+    width: "100%",
+    boxSizing: "border-box",
   }}
 >
-  <span>© {new Date().getFullYear()} {SITE_NAME}</span>
-  <span>All rights reserved. Developed by Zannatul.</span>
-  <span>Raised with care, matched with intention.</span>
+  <span style={{ display: "inline-block", color: "#ffffff" }}>
+    © {new Date().getFullYear()} {SITE_NAME}
+  </span>
+
+  <span style={{ display: "inline-block", color: "#ffffff" }}>
+    All rights reserved. Developed by Zannatul.
+  </span>
+
+  <span style={{ display: "inline-block", color: "#ffffff" }}>
+    Raised with care, matched with intention.
+  </span>
 </div>
+
     </footer>
   );
 }
