@@ -203,7 +203,7 @@ function SiteFooter() {
         }}
       >
         <span>
-          © {new Date().getFullYear()} {SITE_NAME}. All rights reserved.Developed by Zannatul.
+          © {new Date().getFullYear()} {SITE_NAME}. All rights reserved. Developed by Zannatul.
         </span>         
       </div>
     </footer>
