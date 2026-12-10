@@ -115,28 +115,74 @@ function SiteFooter() {
         </div>
 
     
-<div className="footer-socials" aria-label="Social media profiles">
-  <a
-    href="https://www.instagram.com/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="footer-social-button"
-    aria-label="Instagram"
-  >
-    <Instagram size={20} />
-  </a>
+<div className="footer-column">
+  <h2>Stay in touch</h2>
 
-  <a
-    href="https://www.facebook.com/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="footer-social-button"
-    aria-label="Facebook"
+  <div
+    aria-label="Social media profiles"
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: "12px",
+      marginTop: "12px",
+    }}
   >
-    <Facebook size={20} />
-  </a>
+    <a
+      href="https://www.instagram.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Instagram"
+      title="Instagram"
+      style={{
+        width: "42px",
+        height: "42px",
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center",
+        border: "1px solid rgba(255,255,255,0.4)",
+        borderRadius: "50%",
+        color: "#ffffff",
+        textDecoration: "none",
+        cursor: "pointer",
+      }}
+    >
+      <Instagram size={20} aria-hidden="true" />
+    </a>
+
+    <a
+      href="https://www.facebook.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Facebook"
+      title="Facebook"
+      style={{
+        width: "42px",
+        height: "42px",
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center",
+        border: "1px solid rgba(255,255,255,0.4)",
+        borderRadius: "50%",
+        color: "#ffffff",
+        textDecoration: "none",
+        cursor: "pointer",
+      }}
+    >
+      <Facebook size={20} aria-hidden="true" />
+    </a>
+  </div>
+
+  <p
+    style={{
+      marginTop: "14px",
+      color: "#ffffff",
+      fontSize: "12px",
+      lineHeight: 1.6,
+    }}
+  >
+    Follow us for updates, puppy photos, and more.
+  </p>
 </div>
-
 
           <p className="footer-social-note">Social profiles will be linked when they are ready.</p>
         </div>
