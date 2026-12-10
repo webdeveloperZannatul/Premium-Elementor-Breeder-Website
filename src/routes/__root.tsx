@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         name: "description",
         content: "A warm, thoughtful puppy-breeding website focused on health, care, and finding the right home.",
       },
-      { name: "author", content: "Lovable" },
+      
       { property: "og:title", content: "Willow Creek Doodles | Thoughtfully Raised Puppies" },
       {
         property: "og:description",
@@ -93,7 +93,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+    
     ],
     links: [
       {
